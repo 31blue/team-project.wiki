@@ -10,7 +10,7 @@ Devfolio프로젝트의 wiki페이지에 오신걸 환영합니다 🤗
 
 ## Devfolio 프로젝트의 구성원
 
-| **rri**                                                | **rri**                                                | **rri**                                                |
+| **rri**                                                | **rri**                                                | **rriiii**                                             |
 | ------------------------------------------------------ | ------------------------------------------------------ | ------------------------------------------------------ |
 | ![Animal SVG](https://via.placeholder.com/150?text=🐱) | ![Animal SVG](https://via.placeholder.com/150?text=🐶) | ![Animal SVG](https://via.placeholder.com/150?text=🦊) |
 
