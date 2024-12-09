@@ -1,0 +1,4 @@
+Welcome to the team-project wiki!
+바닐라 프로젝트
+
+태킷 프론트엔드 스쿨 12기 2조
